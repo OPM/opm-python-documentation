@@ -53,7 +53,7 @@ jobs:
           with:
             python-version: "3.11"
         - name: Install poetry
-          uses: OPM/actions-poetry@master
+          run: pip install poetry
         - name: Install python dependencies
           run: |
             cd python/sphinx_docs

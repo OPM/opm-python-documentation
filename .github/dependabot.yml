@@ -29,8 +29,7 @@ updates:
 
     # Workflow action pins. Dependabot can only bump actions referenced by a
     # version tag, so this covers actions/checkout and actions/setup-python.
-    # OPM/actions-poetry@master and OPM/github-pages-deploy-action@releases/v4
-    # are branch refs and are left alone.
+    # OPM/github-pages-deploy-action@releases/v4 is a branch ref and is left alone.
     - package-ecosystem: "github-actions"
       directory: "/"
       schedule:
