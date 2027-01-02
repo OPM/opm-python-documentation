@@ -6,7 +6,7 @@ The documentation of the current master can found [here](https://opm.github.io/o
 
 ## Building the documentation locally
 
-Requires Python 3.10 or newer and [poetry](https://python-poetry.org/docs/).
+Requires Python 3.13 or newer and [poetry](https://python-poetry.org/docs/).
 
 1. **Check out the branch you want to build, and commit your changes.**
    `sphinx-versioned` builds from git history rather than from the working

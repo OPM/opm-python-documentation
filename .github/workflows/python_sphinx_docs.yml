@@ -51,7 +51,7 @@ jobs:
         - name: Set up Python
           uses: actions/setup-python@v7
           with:
-            python-version: "3.11"
+            python-version: "3.13"
         - name: Install poetry
           run: pip install poetry
         - name: Install python dependencies
@@ -82,6 +82,10 @@ jobs:
             BRANCHES=$(../scripts/get_doc_branches.sh "${{ github.base_ref || github.ref_name }}")
             echo "Building documentation for branches: $BRANCHES"
             echo "BRANCHES=$BRANCHES" >> "$GITHUB_ENV"
+            # sphinx-versioned only finds local branches, and the checkout creates at most one
+            for branch in $BRANCHES; do
+                git show-ref --quiet --verify "refs/heads/$branch" || git branch "$branch" "origin/$branch"
+            done
             poetry run sphinx-versioned -m master -b "$BRANCHES" --force --git-root ../../
         # sphinx-versioned can build the pages without the menu and still succeed
         - name: Check that every page links to all versions

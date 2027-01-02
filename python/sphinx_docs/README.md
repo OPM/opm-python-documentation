@@ -1,7 +1,7 @@
 # Python scripts for building opm-simulators and opm-common sphinx documentation
 
 ## Installation of the python scripts
-- Requires python3 >= 3.10
+- Requires python3 >= 3.13
 
 ### Using poetry
 For development it is recommended to use poetry:
