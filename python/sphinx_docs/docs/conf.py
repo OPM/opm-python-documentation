@@ -67,6 +67,7 @@ html_context = {
     "display_github": True,
     "github_user": "OPM",
     "github_repo": "opm-python-documentation",
-    "github_version": "master",
-    "conf_py_path": "/python/docs/",
+    # Development branches may not exist in the OPM repository
+    "github_version": branch if branch.startswith("release-") else "master",
+    "conf_py_path": "/python/sphinx_docs/docs/",
 }
