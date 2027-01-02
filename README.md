@@ -24,11 +24,12 @@ Requires Python 3.10 or newer and [poetry](https://python-poetry.org/docs/).
    `docstrings_simulators.json`, which live in `opm-common` and `opm-simulators`
    rather than in this repository. `opmdoc-download-files` fetches the current
    master copies. To build against a pull request in one of those repositories
-   instead, pass its number: `opmdoc-download-files --opm-simulators 1234`.
+   instead, pass its number:
+   `poetry run opmdoc-download-files --opm-simulators 1234`.
 
    On a release branch (`release-*`), skip this download. Release branches build
-   from snapshots of these files committed under `python/`, and
-   `opmdoc-download-files` refuses to run there rather than overwrite them.
+   from snapshots of these files committed under `python/`, which the download
+   could overwrite.
 
 3. **Build, and open the result.**
 
