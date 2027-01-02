@@ -164,193 +164,242 @@
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.__init__">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck_filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.BlackOilSimulator" title="opm.simulators.BlackOilSimulator"><span class="pre">BlackOilSimulator</span></a></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.__init__" title="Link to this definition"></a></dt>
-<dd><p>Constructor using a deck file name.
-
-:param deck_filename: The file name of the deck to be used for the simulation.
-:type deck_filename: str
-:return: The BlackOilSimulator.
-:type return: BlackOilSimulator</p>
+<dd><p>Constructor using a deck file name.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>deck_filename</strong> (<em>str</em>) – The file name of the deck to be used for the simulation.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The BlackOilSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="id0">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#Deck" title="Deck"><span class="pre">Deck</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><span class="pre">EclipseState</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">schedule</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><span class="pre">Schedule</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">summary_config</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><span class="pre">SummaryConfig</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.BlackOilSimulator" title="opm.simulators.BlackOilSimulator"><span class="pre">BlackOilSimulator</span></a></span></span><a class="headerlink" href="#id0" title="Link to this definition"></a></dt>
-<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.
-
-:param deck: Deck object.
-:type deck: Deck
-:param state: EclipseState object.
-:type state: EclipseState
-:param schedule: Schedule object.
-:type schedule: Schedule
-:param summary_config: SummaryConfig object.
-:type summary_config: SummaryConfig
-:return: The BlackOilSimulator.
-:type return: BlackOilSimulator</p>
+<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>deck</strong> (<a class="reference internal" href="common.html#Deck" title="Deck"><em>Deck</em></a>) – Deck object.</p></li>
+<li><p><strong>state</strong> (<a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><em>EclipseState</em></a>) – EclipseState object.</p></li>
+<li><p><strong>schedule</strong> (<a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><em>Schedule</em></a>) – Schedule object.</p></li>
+<li><p><strong>summary_config</strong> (<a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><em>SummaryConfig</em></a>) – SummaryConfig object.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The BlackOilSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.advance">
 <span class="sig-name descname"><span class="pre">advance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">report_step</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.advance" title="Link to this definition"></a></dt>
-<dd><p>Advances the simulation to a specific report step.
-
-:param report_step: Target report step to advance to.
-:type report_step: int</p>
+<dd><p>Advances the simulation to a specific report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>report_step</strong> (<em>int</em>) – Target report step to advance to.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.check_simulation_finished">
 <span class="sig-name descname"><span class="pre">check_simulation_finished</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.check_simulation_finished" title="Link to this definition"></a></dt>
-<dd><p>Checks if the simulation has finished.
-
-:return: True if the simulation is finished, False otherwise.
-:type return: bool</p>
+<dd><p>Checks if the simulation has finished.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>True if the simulation is finished, False otherwise.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.current_step">
 <span class="sig-name descname"><span class="pre">current_step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.current_step" title="Link to this definition"></a></dt>
-<dd><p>Gets the current simulation step.
-
-:return: The current step number.</p>
+<dd><p>Gets the current simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The current step number.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_cell_volumes">
 <span class="sig-name descname"><span class="pre">get_cell_volumes</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_cell_volumes" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the cell volumes of the simulation grid.
-
-:return: An array of cell volumes.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the cell volumes of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of cell volumes.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_dt">
 <span class="sig-name descname"><span class="pre">get_dt</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_dt" title="Link to this definition"></a></dt>
-<dd><p>Gets the timestep size of the last completed step.
-
-:return: Timestep size in days.
-:type return: float</p>
+<dd><p>Gets the timestep size of the last completed step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Timestep size in days.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_fluidstate_variable">
 <span class="sig-name descname"><span class="pre">get_fluidstate_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_fluidstate_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves a fluid state variable for the simulation grid.
-
-:param name: The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).
-:type name: str
-
-:return: An array of fluid state variables.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves a fluid state variable for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of fluid state variables.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_porosity">
 <span class="sig-name descname"><span class="pre">get_porosity</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_porosity" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the porosity values of the simulation grid.
-
-:return: An array of porosity values.
-:type return: numpy.ndarray</p>
+<dd><p>Retrieves the porosity values of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of porosity values.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_primary_variable">
 <span class="sig-name descname"><span class="pre">get_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_primary_variable_meaning">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_primary_variable_meaning" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning of the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.
-:type return: NDArray[int]</p>
+<dd><p>Retrieves the primary variable meaning of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.get_primary_variable_meaning_map">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.get_primary_variable_meaning_map" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning map for each primary variable.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.
-:type return: dict[str, int]</p>
+<dd><p>Retrieves the primary variable meaning map for each primary variable.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.run">
 <span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.run" title="Link to this definition"></a></dt>
-<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.
-
-:return: EXIT_SUCCESS if the simulation completes successfully.</p>
+<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the simulation completes successfully.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.set_porosity">
 <span class="sig-name descname"><span class="pre">set_porosity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.set_porosity" title="Link to this definition"></a></dt>
-<dd><p>Sets the porosity values for the simulation grid.
-
-:param array: An array of porosity values to be set.
-:type array: NDArray[float]</p>
+<dd><p>Sets the porosity values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>array</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of porosity values to be set.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.set_primary_variable">
 <span class="sig-name descname"><span class="pre">set_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.set_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Sets the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-:param value: An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.
-:type value: NDArray[float]</p>
+<dd><p>Sets the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p></li>
+<li><p><strong>value</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.</p></li>
+</ul>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.setup_mpi">
 <span class="sig-name descname"><span class="pre">setup_mpi</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">init</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">finalize</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.setup_mpi" title="Link to this definition"></a></dt>
-<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.
-
-:param init: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.
-:param finalize: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.
-
-:return: None</p>
+<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>init</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.</p></li>
+<li><p><strong>finalize</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>None</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.step">
 <span class="sig-name descname"><span class="pre">step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.step" title="Link to this definition"></a></dt>
-<dd><p>Executes the next simulation report step.
-
-:return: Result of the simulation step.</p>
+<dd><p>Executes the next simulation report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Result of the simulation step.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.step_cleanup">
 <span class="sig-name descname"><span class="pre">step_cleanup</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.step_cleanup" title="Link to this definition"></a></dt>
-<dd><p>Performs cleanup after the last simulation step.
-
-:return: EXIT_SUCCESS if cleanup is successful.</p>
+<dd><p>Performs cleanup after the last simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if cleanup is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.BlackOilSimulator.step_init">
 <span class="sig-name descname"><span class="pre">step_init</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.BlackOilSimulator.step_init" title="Link to this definition"></a></dt>
-<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code>
-
-:return: EXIT_SUCCESS if the initialization is successful.</p>
+<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the initialization is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 </dd></dl>
@@ -362,193 +411,242 @@
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.__init__">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck_filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.GasWaterSimulator" title="opm.simulators.GasWaterSimulator"><span class="pre">GasWaterSimulator</span></a></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.__init__" title="Link to this definition"></a></dt>
-<dd><p>Constructor using a deck file name.
-
-:param deck_filename: The file name of the deck to be used for the simulation.
-:type deck_filename: str
-:return: The GasWaterSimulator.
-:type return: GasWaterSimulator</p>
+<dd><p>Constructor using a deck file name.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>deck_filename</strong> (<em>str</em>) – The file name of the deck to be used for the simulation.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The GasWaterSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="id1">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#Deck" title="Deck"><span class="pre">Deck</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><span class="pre">EclipseState</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">schedule</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><span class="pre">Schedule</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">summary_config</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><span class="pre">SummaryConfig</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.GasWaterSimulator" title="opm.simulators.GasWaterSimulator"><span class="pre">GasWaterSimulator</span></a></span></span><a class="headerlink" href="#id1" title="Link to this definition"></a></dt>
-<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.
-
-:param deck: Deck object.
-:type deck: Deck
-:param state: EclipseState object.
-:type state: EclipseState
-:param schedule: Schedule object.
-:type schedule: Schedule
-:param summary_config: SummaryConfig object.
-:type summary_config: SummaryConfig
-:return: The GasWaterSimulator.
-:type return: GasWaterSimulator</p>
+<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>deck</strong> (<a class="reference internal" href="common.html#Deck" title="Deck"><em>Deck</em></a>) – Deck object.</p></li>
+<li><p><strong>state</strong> (<a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><em>EclipseState</em></a>) – EclipseState object.</p></li>
+<li><p><strong>schedule</strong> (<a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><em>Schedule</em></a>) – Schedule object.</p></li>
+<li><p><strong>summary_config</strong> (<a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><em>SummaryConfig</em></a>) – SummaryConfig object.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The GasWaterSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.advance">
 <span class="sig-name descname"><span class="pre">advance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">report_step</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.advance" title="Link to this definition"></a></dt>
-<dd><p>Advances the simulation to a specific report step.
-
-:param report_step: Target report step to advance to.
-:type report_step: int</p>
+<dd><p>Advances the simulation to a specific report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>report_step</strong> (<em>int</em>) – Target report step to advance to.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.check_simulation_finished">
 <span class="sig-name descname"><span class="pre">check_simulation_finished</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.check_simulation_finished" title="Link to this definition"></a></dt>
-<dd><p>Checks if the simulation has finished.
-
-:return: True if the simulation is finished, False otherwise.
-:type return: bool</p>
+<dd><p>Checks if the simulation has finished.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>True if the simulation is finished, False otherwise.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.current_step">
 <span class="sig-name descname"><span class="pre">current_step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.current_step" title="Link to this definition"></a></dt>
-<dd><p>Gets the current simulation step.
-
-:return: The current step number.</p>
+<dd><p>Gets the current simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The current step number.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_cell_volumes">
 <span class="sig-name descname"><span class="pre">get_cell_volumes</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_cell_volumes" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the cell volumes of the simulation grid.
-
-:return: An array of cell volumes.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the cell volumes of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of cell volumes.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_dt">
 <span class="sig-name descname"><span class="pre">get_dt</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_dt" title="Link to this definition"></a></dt>
-<dd><p>Gets the timestep size of the last completed step.
-
-:return: Timestep size in days.
-:type return: float</p>
+<dd><p>Gets the timestep size of the last completed step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Timestep size in days.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_fluidstate_variable">
 <span class="sig-name descname"><span class="pre">get_fluidstate_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_fluidstate_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves a fluid state variable for the simulation grid.
-
-:param name: The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).
-:type name: str
-
-:return: An array of fluid state variables.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves a fluid state variable for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of fluid state variables.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_porosity">
 <span class="sig-name descname"><span class="pre">get_porosity</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_porosity" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the porosity values of the simulation grid.
-
-:return: An array of porosity values.
-:type return: numpy.ndarray</p>
+<dd><p>Retrieves the porosity values of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of porosity values.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_primary_variable">
 <span class="sig-name descname"><span class="pre">get_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_primary_variable_meaning">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_primary_variable_meaning" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning of the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.
-:type return: NDArray[int]</p>
+<dd><p>Retrieves the primary variable meaning of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.get_primary_variable_meaning_map">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.get_primary_variable_meaning_map" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning map for each primary variable.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.
-:type return: dict[str, int]</p>
+<dd><p>Retrieves the primary variable meaning map for each primary variable.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.run">
 <span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.run" title="Link to this definition"></a></dt>
-<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.
-
-:return: EXIT_SUCCESS if the simulation completes successfully.</p>
+<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the simulation completes successfully.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.set_porosity">
 <span class="sig-name descname"><span class="pre">set_porosity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.set_porosity" title="Link to this definition"></a></dt>
-<dd><p>Sets the porosity values for the simulation grid.
-
-:param array: An array of porosity values to be set.
-:type array: NDArray[float]</p>
+<dd><p>Sets the porosity values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>array</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of porosity values to be set.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.set_primary_variable">
 <span class="sig-name descname"><span class="pre">set_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.set_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Sets the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-:param value: An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.
-:type value: NDArray[float]</p>
+<dd><p>Sets the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p></li>
+<li><p><strong>value</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.</p></li>
+</ul>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.setup_mpi">
 <span class="sig-name descname"><span class="pre">setup_mpi</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">init</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">finalize</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.setup_mpi" title="Link to this definition"></a></dt>
-<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.
-
-:param init: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.
-:param finalize: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.
-
-:return: None</p>
+<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>init</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.</p></li>
+<li><p><strong>finalize</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>None</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.step">
 <span class="sig-name descname"><span class="pre">step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.step" title="Link to this definition"></a></dt>
-<dd><p>Executes the next simulation report step.
-
-:return: Result of the simulation step.</p>
+<dd><p>Executes the next simulation report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Result of the simulation step.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.step_cleanup">
 <span class="sig-name descname"><span class="pre">step_cleanup</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.step_cleanup" title="Link to this definition"></a></dt>
-<dd><p>Performs cleanup after the last simulation step.
-
-:return: EXIT_SUCCESS if cleanup is successful.</p>
+<dd><p>Performs cleanup after the last simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if cleanup is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.GasWaterSimulator.step_init">
 <span class="sig-name descname"><span class="pre">step_init</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.GasWaterSimulator.step_init" title="Link to this definition"></a></dt>
-<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code>
-
-:return: EXIT_SUCCESS if the initialization is successful.</p>
+<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the initialization is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 </dd></dl>
@@ -560,193 +658,242 @@
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.__init__">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck_filename</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.OnePhaseSimulator" title="opm.simulators.OnePhaseSimulator"><span class="pre">OnePhaseSimulator</span></a></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.__init__" title="Link to this definition"></a></dt>
-<dd><p>Constructor using a deck file name.
-
-:param deck_filename: The file name of the deck to be used for the simulation.
-:type deck_filename: str
-:return: The OnePhaseSimulator.
-:type return: OnePhaseSimulator</p>
+<dd><p>Constructor using a deck file name.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>deck_filename</strong> (<em>str</em>) – The file name of the deck to be used for the simulation.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The OnePhaseSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="id2">
 <span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">deck</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#Deck" title="Deck"><span class="pre">Deck</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><span class="pre">EclipseState</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">schedule</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><span class="pre">Schedule</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">summary_config</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><span class="pre">SummaryConfig</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#opm.simulators.OnePhaseSimulator" title="opm.simulators.OnePhaseSimulator"><span class="pre">OnePhaseSimulator</span></a></span></span><a class="headerlink" href="#id2" title="Link to this definition"></a></dt>
-<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.
-
-:param deck: Deck object.
-:type deck: Deck
-:param state: EclipseState object.
-:type state: EclipseState
-:param schedule: Schedule object.
-:type schedule: Schedule
-:param summary_config: SummaryConfig object.
-:type summary_config: SummaryConfig
-:return: The OnePhaseSimulator.
-:type return: OnePhaseSimulator</p>
+<dd><p>Constructor using Deck, EclipseState, Schedule, and SummaryConfig objects.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>deck</strong> (<a class="reference internal" href="common.html#Deck" title="Deck"><em>Deck</em></a>) – Deck object.</p></li>
+<li><p><strong>state</strong> (<a class="reference internal" href="common.html#opm.io.ecl_state.EclipseState" title="opm.io.ecl_state.EclipseState"><em>EclipseState</em></a>) – EclipseState object.</p></li>
+<li><p><strong>schedule</strong> (<a class="reference internal" href="common.html#opm.io.schedule.Schedule" title="opm.io.schedule.Schedule"><em>Schedule</em></a>) – Schedule object.</p></li>
+<li><p><strong>summary_config</strong> (<a class="reference internal" href="common.html#opm.io.summary.SummaryConfig" title="opm.io.summary.SummaryConfig"><em>SummaryConfig</em></a>) – SummaryConfig object.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>The OnePhaseSimulator.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.advance">
 <span class="sig-name descname"><span class="pre">advance</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">report_step</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.advance" title="Link to this definition"></a></dt>
-<dd><p>Advances the simulation to a specific report step.
-
-:param report_step: Target report step to advance to.
-:type report_step: int</p>
+<dd><p>Advances the simulation to a specific report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>report_step</strong> (<em>int</em>) – Target report step to advance to.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.check_simulation_finished">
 <span class="sig-name descname"><span class="pre">check_simulation_finished</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.check_simulation_finished" title="Link to this definition"></a></dt>
-<dd><p>Checks if the simulation has finished.
-
-:return: True if the simulation is finished, False otherwise.
-:type return: bool</p>
+<dd><p>Checks if the simulation has finished.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>True if the simulation is finished, False otherwise.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.current_step">
 <span class="sig-name descname"><span class="pre">current_step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.current_step" title="Link to this definition"></a></dt>
-<dd><p>Gets the current simulation step.
-
-:return: The current step number.</p>
+<dd><p>Gets the current simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The current step number.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_cell_volumes">
 <span class="sig-name descname"><span class="pre">get_cell_volumes</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_cell_volumes" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the cell volumes of the simulation grid.
-
-:return: An array of cell volumes.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the cell volumes of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of cell volumes.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_dt">
 <span class="sig-name descname"><span class="pre">get_dt</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_dt" title="Link to this definition"></a></dt>
-<dd><p>Gets the timestep size of the last completed step.
-
-:return: Timestep size in days.
-:type return: float</p>
+<dd><p>Gets the timestep size of the last completed step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Timestep size in days.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_fluidstate_variable">
 <span class="sig-name descname"><span class="pre">get_fluidstate_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_fluidstate_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves a fluid state variable for the simulation grid.
-
-:param name: The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).
-:type name: str
-
-:return: An array of fluid state variables.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves a fluid state variable for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>name</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pw’ (pressure water), ‘pg’ (pressure gas), ‘po’ (pressure oil), ‘rho_w’ (density water), ‘rho_g’ (density gas), ‘rho_o’ (density oil)’Rs’ (soultion gas-oil ratio), ‘Rv’ (volatile gas-oil ratio), ‘Sw’ (water saturation), ‘Sg’ (gas saturation), ‘So’ (oil saturation), and ‘T’ (temperature).</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of fluid state variables.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_porosity">
 <span class="sig-name descname"><span class="pre">get_porosity</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_porosity" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the porosity values of the simulation grid.
-
-:return: An array of porosity values.
-:type return: numpy.ndarray</p>
+<dd><p>Retrieves the porosity values of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>An array of porosity values.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_primary_variable">
 <span class="sig-name descname"><span class="pre">get_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.
-:type return: NDArray[float]</p>
+<dd><p>Retrieves the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable values. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_primary_variable_meaning">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_primary_variable_meaning" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning of the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.
-:type return: NDArray[int]</p>
+<dd><p>Retrieves the primary variable meaning of the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>An array of primary variable meanings. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable_meaning_map()</span></code> for more information.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.get_primary_variable_meaning_map">
 <span class="sig-name descname"><span class="pre">get_primary_variable_meaning_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.get_primary_variable_meaning_map" title="Link to this definition"></a></dt>
-<dd><p>Retrieves the primary variable meaning map for each primary variable.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-
-:return: A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.
-:type return: dict[str, int]</p>
+<dd><p>Retrieves the primary variable meaning map for each primary variable.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>A dictionary of primary variable meanings. The keys are the primary variable meanings and the values are the corresponding integer codes. The integer codes are used to represent the primary variable meanings in the simulation grid. For variable name ‘pressure’, the valid keys are: ‘Po’, ‘Pg’, and ‘Pw’, for variable name ‘water’, the valid keys are: ‘Sw’, ‘Rvw’, ‘Rsw’, and ‘Disabled’, for variable name ‘gas’, the valid keys are: ‘Sg’, ‘Rs’, ‘Rv’, and ‘Disabled’, for variable name ‘brine’, the valid keys are: ‘Cs’, ‘Sp’, and ‘Disabled’.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.run">
 <span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.run" title="Link to this definition"></a></dt>
-<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.
-
-:return: EXIT_SUCCESS if the simulation completes successfully.</p>
+<dd><p>Runs the simulation to completion with the provided deck file or previously set deck.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the simulation completes successfully.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.set_porosity">
 <span class="sig-name descname"><span class="pre">set_porosity</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.set_porosity" title="Link to this definition"></a></dt>
-<dd><p>Sets the porosity values for the simulation grid.
-
-:param array: An array of porosity values to be set.
-:type array: NDArray[float]</p>
+<dd><p>Sets the porosity values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>array</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of porosity values to be set.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.set_primary_variable">
 <span class="sig-name descname"><span class="pre">set_primary_variable</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">variable</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">NDArray</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.set_primary_variable" title="Link to this definition"></a></dt>
-<dd><p>Sets the primary variable’s values for the simulation grid.
-
-:param variable: The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.
-:type variable: str
-:param value: An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.
-:type value: NDArray[float]</p>
+<dd><p>Sets the primary variable’s values for the simulation grid.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>variable</strong> (<em>str</em>) – The name of the variable. Valid names are ‘pressure’, ‘water’, ‘gas’, and ‘brine’.</p></li>
+<li><p><strong>value</strong> (<em>NDArray</em><em>[</em><em>float</em><em>]</em>) – An array of primary variable values to be set. See <code class="docutils literal notranslate"><span class="pre">get_primary_variable()</span></code> for more information.</p></li>
+</ul>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.setup_mpi">
 <span class="sig-name descname"><span class="pre">setup_mpi</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">init</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">finalize</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.setup_mpi" title="Link to this definition"></a></dt>
-<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.
-
-:param init: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.
-:param finalize: Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.
-
-:return: None</p>
+<dd><p>Sets MPI up for parallel simulation. This method should be called before any other method.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>init</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Init()</span></code> or not.</p></li>
+<li><p><strong>finalize</strong> – Whether to call <code class="docutils literal notranslate"><span class="pre">MPI_Finalize()</span></code> when the simulator object goes out of scope.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>None</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.step">
 <span class="sig-name descname"><span class="pre">step</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.step" title="Link to this definition"></a></dt>
-<dd><p>Executes the next simulation report step.
-
-:return: Result of the simulation step.</p>
+<dd><p>Executes the next simulation report step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>Result of the simulation step.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.step_cleanup">
 <span class="sig-name descname"><span class="pre">step_cleanup</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.step_cleanup" title="Link to this definition"></a></dt>
-<dd><p>Performs cleanup after the last simulation step.
-
-:return: EXIT_SUCCESS if cleanup is successful.</p>
+<dd><p>Performs cleanup after the last simulation step.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if cleanup is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="opm.simulators.OnePhaseSimulator.step_init">
 <span class="sig-name descname"><span class="pre">step_init</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#opm.simulators.OnePhaseSimulator.step_init" title="Link to this definition"></a></dt>
-<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code>
-
-:return: EXIT_SUCCESS if the initialization is successful.</p>
+<dd><p>Initializes the simulation before taking the first report step. This method should be called before the first call to <code class="docutils literal notranslate"><span class="pre">step()</span></code></p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>EXIT_SUCCESS if the initialization is successful.</p>
+</dd>
+</dl>
 </dd></dl>
 
 </dd></dl>
